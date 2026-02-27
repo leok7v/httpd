@@ -1,0 +1,16 @@
+# Runtime artifacts
+tmp/*
+!tmp/.empty
+
+# Ignore local agent working files but keep scaffold
+.codex/*
+!.codex/.empty
+!.codex/AGENTS.md
+.claude/*
+!.claude/.empty
+!.claude/AGENTS.md
+.cursor/*
+!.cursor/.empty
+!.cursor/AGENTS.md
+.gemini/*
+!.gemini/.empty
